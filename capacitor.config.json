@@ -1,0 +1,20 @@
+{
+  "appId": "com.arctiumlabs.bunkers",
+  "appName": "Bunkers",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#0d0f12"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#0d0f12",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#0d0f12"
+    }
+  }
+}
